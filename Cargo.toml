@@ -1,0 +1,21 @@
+[package]
+repository = "https://github.com/SuperInstance/act-replay"
+
+name = "act-replay"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Refuse actuation unless the caller-supplied fact lift, query, and hold checks all passed."
+readme = "README.md"
+keywords = ["gate", "actuation", "replay"]
+categories = ["embedded"]
+
+[lib]
+name = "act_replay"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
